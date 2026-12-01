@@ -1,6 +1,6 @@
-# Algorithmic Problems for .NET Interviews and Learning
+# Algorithmic Problems for .NET Learning
 
-A small .NET solution for studying common algorithmic patterns through production-style C# implementations, tests, and executable examples. It is designed as ongoing learning material, not as a collection of interview answers to memorize.
+A small .NET solution for studying common algorithmic patterns through production-style C# implementations, tests, and executable examples. It is designed as ongoing learning material.
 
 ## Projects
 

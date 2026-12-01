@@ -12,7 +12,7 @@ Before coding, clarify:
 4. What are the time and space constraints?
 5. Which invariant makes the proposed algorithm correct?
 
-After coding, test the smallest input, a typical input, a boundary, and a case that disproves a tempting but incorrect shortcut. In a technical interview, explain the brute-force baseline before optimizing and state the trade-off you are making.
+After coding, test the smallest input, a typical input, a boundary, and a case that disproves a tempting but incorrect shortcut. Explain the brute-force baseline before optimizing and state the trade-off you are making.
 
 ## 1. Two Sum — hash map
 
